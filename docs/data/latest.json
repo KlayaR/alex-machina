@@ -1,272 +1,272 @@
 {
-  "genere_le": "2026-12-06T15:18:00+00:00",
+  "genere_le": "2026-12-08T07:02:42+00:00",
   "avertissement": "Aucun de ces chiffres ne permet de prédire quoi que ce soit. Un tirage du Loto est indépendant de tous les précédents : les 1 906 884 combinaisons ont exactement la même probabilité, à chaque tirage, pour toujours. Ce site existe pour le montrer, pas pour le contourner.",
-  "tirages_analyses": 2843,
+  "tirages_analyses": 2844,
   "dernier_tirage": {
-    "date": "2026-12-05",
-    "jour": "samedi",
+    "date": "2026-12-07",
+    "jour": "lundi",
     "boules": [
-      3,
-      5,
-      20,
-      28,
-      31
+      8,
+      10,
+      19,
+      26,
+      43
     ],
     "chance": 9,
     "rapports": {
       "1": {
-        "gagnants": 2,
-        "rapport": 1000000.0
+        "gagnants": 0,
+        "rapport": 2000000.0
       },
       "2": {
-        "gagnants": 4,
-        "rapport": 57738.7
+        "gagnants": 2,
+        "rapport": 66118.8
       },
       "3": {
-        "gagnants": 76,
-        "rapport": 741.7
+        "gagnants": 53,
+        "rapport": 608.9
       },
       "4": {
-        "gagnants": 782,
-        "rapport": 259.9
+        "gagnants": 437,
+        "rapport": 266.3
       },
       "5": {
-        "gagnants": 3222,
-        "rapport": 37.7
+        "gagnants": 1539,
+        "rapport": 45.2
       },
       "6": {
-        "gagnants": 29206,
-        "rapport": 14.9
+        "gagnants": 15568,
+        "rapport": 16.0
       },
       "7": {
-        "gagnants": 38391,
-        "rapport": 8.8
+        "gagnants": 20551,
+        "rapport": 9.4
       },
       "8": {
-        "gagnants": 353271,
+        "gagnants": 198158,
         "rapport": 3.8
       },
       "9": {
-        "gagnants": 440850,
+        "gagnants": 249360,
         "rapport": 2.2
       }
     }
   },
-  "prochain_tirage": "2026-12-07",
+  "prochain_tirage": "2026-12-09",
   "predictions": [
     {
       "strategie": "uniforme",
       "libelle": "Hasard pur",
       "boules": [
-        10,
-        13,
-        28,
-        34,
-        49
+        3,
+        16,
+        25,
+        40,
+        48
       ],
-      "chance": 4,
+      "chance": 2,
       "probabilite_rang1": 5.244157484146912e-08
     },
     {
       "strategie": "chauds",
       "libelle": "Numéros chauds",
       "boules": [
-        15,
+        2,
         16,
-        18,
-        41,
-        42
+        22,
+        42,
+        43
       ],
-      "chance": 2,
+      "chance": 5,
       "probabilite_rang1": 5.244157484146912e-08
     },
     {
       "strategie": "retards",
       "libelle": "Retardataires",
       "boules": [
-        7,
-        11,
-        25,
-        30,
-        43
+        17,
+        18,
+        34,
+        37,
+        46
       ],
-      "chance": 6,
+      "chance": 5,
       "probabilite_rang1": 5.244157484146912e-08
     },
     {
       "strategie": "machina",
       "libelle": "Alex Machina",
       "boules": [
-        11,
         13,
         16,
-        38,
-        43
+        17,
+        33,
+        46
       ],
-      "chance": 4,
+      "chance": 6,
       "probabilite_rang1": 5.244157484146912e-08
     }
   ],
   "grilles_contre_courant": [
     {
       "boules": [
-        13,
-        35,
-        37,
-        38,
-        42
-      ],
-      "chance": 1,
-      "co_gagnants_relatifs": 0.6277,
-      "gain_relatif": 1.593,
-      "gain_relatif_avec_chance": 2.11
-    },
-    {
-      "boules": [
-        23,
-        33,
-        35,
-        36,
-        38
-      ],
-      "chance": 10,
-      "co_gagnants_relatifs": 0.6277,
-      "gain_relatif": 1.593,
-      "gain_relatif_avec_chance": 1.9944
-    },
-    {
-      "boules": [
-        13,
-        33,
-        34,
-        40,
-        45
-      ],
-      "chance": 2,
-      "co_gagnants_relatifs": 0.6277,
-      "gain_relatif": 1.593,
-      "gain_relatif_avec_chance": 1.8272
-    },
-    {
-      "boules": [
-        17,
+        22,
         32,
         33,
-        40,
+        35,
         43
       ],
-      "chance": 6,
-      "co_gagnants_relatifs": 0.6277,
-      "gain_relatif": 1.593,
-      "gain_relatif_avec_chance": 1.6985
+      "chance": 1,
+      "co_gagnants_relatifs": 0.6276,
+      "gain_relatif": 1.5933,
+      "gain_relatif_avec_chance": 2.1101
     },
     {
       "boules": [
         15,
         32,
+        37,
+        38,
+        43
+      ],
+      "chance": 10,
+      "co_gagnants_relatifs": 0.6276,
+      "gain_relatif": 1.5933,
+      "gain_relatif_avec_chance": 1.9945
+    },
+    {
+      "boules": [
+        13,
+        33,
+        36,
+        41,
+        42
+      ],
+      "chance": 2,
+      "co_gagnants_relatifs": 0.6276,
+      "gain_relatif": 1.5933,
+      "gain_relatif_avec_chance": 1.8273
+    },
+    {
+      "boules": [
+        14,
+        33,
         36,
         37,
-        44
+        45
+      ],
+      "chance": 6,
+      "co_gagnants_relatifs": 0.6276,
+      "gain_relatif": 1.5933,
+      "gain_relatif_avec_chance": 1.6985
+    },
+    {
+      "boules": [
+        15,
+        33,
+        34,
+        37,
+        46
       ],
       "chance": 4,
-      "co_gagnants_relatifs": 0.6282,
-      "gain_relatif": 1.5919,
-      "gain_relatif_avec_chance": 1.626
+      "co_gagnants_relatifs": 0.6276,
+      "gain_relatif": 1.5933,
+      "gain_relatif_avec_chance": 1.6273
     },
     {
       "boules": [
         16,
-        32,
-        35,
-        40,
-        41
+        34,
+        37,
+        38,
+        40
       ],
       "chance": 9,
-      "co_gagnants_relatifs": 0.6282,
-      "gain_relatif": 1.5919,
-      "gain_relatif_avec_chance": 1.5649
+      "co_gagnants_relatifs": 0.6276,
+      "gain_relatif": 1.5933,
+      "gain_relatif_avec_chance": 1.5682
     }
   ],
   "biais_numero_chance": {
-    "tirages": 1526,
-    "periode": "2017-03-06 → 2026-12-05",
+    "tirages": 1527,
+    "periode": "2017-03-06 → 2026-12-07",
     "numeros": [
       {
         "numero": 1,
-        "co_gagnants_relatifs": 0.755,
-        "effet_pct": -24.5,
-        "t": -25.96,
-        "gain_si_joue_pct": 32.45
+        "co_gagnants_relatifs": 0.7551,
+        "effet_pct": -24.49,
+        "t": -25.93,
+        "gain_si_joue_pct": 32.44
       },
       {
         "numero": 10,
-        "co_gagnants_relatifs": 0.7987,
-        "effet_pct": -20.13,
-        "t": -21.55,
-        "gain_si_joue_pct": 25.2
+        "co_gagnants_relatifs": 0.7988,
+        "effet_pct": -20.12,
+        "t": -21.52,
+        "gain_si_joue_pct": 25.18
       },
       {
         "numero": 2,
-        "co_gagnants_relatifs": 0.8718,
-        "effet_pct": -12.82,
-        "t": -13.32,
-        "gain_si_joue_pct": 14.7
+        "co_gagnants_relatifs": 0.8719,
+        "effet_pct": -12.81,
+        "t": -13.3,
+        "gain_si_joue_pct": 14.69
       },
       {
         "numero": 6,
-        "co_gagnants_relatifs": 0.9379,
-        "effet_pct": -6.21,
-        "t": -5.71,
-        "gain_si_joue_pct": 6.62
+        "co_gagnants_relatifs": 0.9381,
+        "effet_pct": -6.19,
+        "t": -5.69,
+        "gain_si_joue_pct": 6.6
       },
       {
         "numero": 4,
-        "co_gagnants_relatifs": 0.979,
-        "effet_pct": -2.1,
-        "t": -1.96,
-        "gain_si_joue_pct": 2.15
+        "co_gagnants_relatifs": 0.9791,
+        "effet_pct": -2.09,
+        "t": -1.94,
+        "gain_si_joue_pct": 2.13
       },
       {
         "numero": 9,
-        "co_gagnants_relatifs": 1.0172,
-        "effet_pct": 1.72,
-        "t": 1.7,
-        "gain_si_joue_pct": -1.69
+        "co_gagnants_relatifs": 1.016,
+        "effet_pct": 1.6,
+        "t": 1.58,
+        "gain_si_joue_pct": -1.57
       },
       {
         "numero": 8,
-        "co_gagnants_relatifs": 1.0523,
-        "effet_pct": 5.23,
-        "t": 4.86,
-        "gain_si_joue_pct": -4.97
+        "co_gagnants_relatifs": 1.0525,
+        "effet_pct": 5.25,
+        "t": 4.87,
+        "gain_si_joue_pct": -4.99
       },
       {
         "numero": 3,
-        "co_gagnants_relatifs": 1.0836,
-        "effet_pct": 8.36,
-        "t": 7.75,
-        "gain_si_joue_pct": -7.72
+        "co_gagnants_relatifs": 1.0838,
+        "effet_pct": 8.38,
+        "t": 7.76,
+        "gain_si_joue_pct": -7.73
       },
       {
         "numero": 5,
-        "co_gagnants_relatifs": 1.1939,
-        "effet_pct": 19.39,
+        "co_gagnants_relatifs": 1.1941,
+        "effet_pct": 19.41,
         "t": 17.16,
-        "gain_si_joue_pct": -16.24
+        "gain_si_joue_pct": -16.25
       },
       {
         "numero": 7,
-        "co_gagnants_relatifs": 1.4958,
-        "effet_pct": 49.58,
-        "t": 38.37,
-        "gain_si_joue_pct": -33.15
+        "co_gagnants_relatifs": 1.4961,
+        "effet_pct": 49.61,
+        "t": 38.36,
+        "gain_si_joue_pct": -33.16
       }
     ]
   },
   "uniformite": {
-    "khi2": 37.471,
+    "khi2": 37.091,
     "ddl": 48,
-    "p_value": 0.8634,
+    "p_value": 0.8732,
     "verdict": "compatible avec un tirage parfaitement uniforme"
   },
   "frequences": {
@@ -277,9 +277,9 @@
     "5": 294,
     "6": 297,
     "7": 297,
-    "8": 269,
+    "8": 270,
     "9": 294,
-    "10": 288,
+    "10": 289,
     "11": 271,
     "12": 281,
     "13": 327,
@@ -288,14 +288,14 @@
     "16": 301,
     "17": 289,
     "18": 280,
-    "19": 265,
+    "19": 266,
     "20": 281,
     "21": 279,
     "22": 319,
     "23": 291,
     "24": 296,
     "25": 276,
-    "26": 300,
+    "26": 301,
     "27": 289,
     "28": 292,
     "29": 302,
@@ -312,7 +312,7 @@
     "40": 289,
     "41": 331,
     "42": 274,
-    "43": 273,
+    "43": 274,
     "44": 284,
     "45": 292,
     "46": 283,
@@ -321,67 +321,67 @@
     "49": 294
   },
   "retards": {
-    "1": 8,
-    "2": 5,
-    "3": 0,
-    "4": 10,
-    "5": 0,
-    "6": 8,
-    "7": 6,
-    "8": 9,
-    "9": 1,
-    "10": 5,
-    "11": 33,
-    "12": 6,
-    "13": 17,
-    "14": 10,
-    "15": 2,
-    "16": 26,
-    "17": 2,
-    "18": 13,
-    "19": 9,
-    "20": 0,
-    "21": 12,
-    "22": 2,
-    "23": 12,
-    "24": 3,
-    "25": 6,
-    "26": 1,
-    "27": 9,
-    "28": 0,
-    "29": 10,
-    "30": 5,
-    "31": 0,
-    "32": 3,
-    "33": 12,
-    "34": 25,
-    "35": 4,
-    "36": 22,
-    "37": 11,
-    "38": 7,
-    "39": 1,
-    "40": 6,
-    "41": 3,
-    "42": 4,
-    "43": 32,
-    "44": 1,
-    "45": 5,
-    "46": 6,
-    "47": 18,
-    "48": 29,
-    "49": 1
+    "1": 9,
+    "2": 6,
+    "3": 1,
+    "4": 11,
+    "5": 1,
+    "6": 9,
+    "7": 7,
+    "8": 0,
+    "9": 2,
+    "10": 0,
+    "11": 34,
+    "12": 7,
+    "13": 18,
+    "14": 11,
+    "15": 3,
+    "16": 27,
+    "17": 3,
+    "18": 14,
+    "19": 0,
+    "20": 1,
+    "21": 13,
+    "22": 3,
+    "23": 13,
+    "24": 4,
+    "25": 7,
+    "26": 0,
+    "27": 10,
+    "28": 1,
+    "29": 11,
+    "30": 6,
+    "31": 1,
+    "32": 4,
+    "33": 13,
+    "34": 26,
+    "35": 5,
+    "36": 23,
+    "37": 12,
+    "38": 8,
+    "39": 2,
+    "40": 7,
+    "41": 4,
+    "42": 5,
+    "43": 0,
+    "44": 2,
+    "45": 6,
+    "46": 7,
+    "47": 19,
+    "48": 30,
+    "49": 2
   },
   "backtest": {
     "periode": [
-      "2024-05-18",
-      "2026-12-05"
+      "2024-05-20",
+      "2026-12-07"
     ],
     "tirages": 400,
     "resultats": [
       {
         "strategie": "uniforme",
         "grilles": 1200,
-        "bons_numeros_moyens": 0.5358,
+        "bons_numeros_moyens": 0.535,
         "taux_grilles_gagnantes": 0.1533,
         "retour_sur_mise_pct": -70.19,
         "p_value_vs_hasard": 1.0,
@@ -390,7 +390,7 @@
       {
         "strategie": "chauds",
         "grilles": 1200,
-        "bons_numeros_moyens": 0.4833,
+        "bons_numeros_moyens": 0.4825,
         "taux_grilles_gagnantes": 0.1692,
         "retour_sur_mise_pct": -70.55,
         "p_value_vs_hasard": 0.0598,
@@ -399,11 +399,11 @@
       {
         "strategie": "retards",
         "grilles": 1200,
-        "bons_numeros_moyens": 0.5025,
-        "taux_grilles_gagnantes": 0.1708,
-        "retour_sur_mise_pct": -59.5,
-        "p_value_vs_hasard": 0.2428,
-        "p_value_holm": 0.2428
+        "bons_numeros_moyens": 0.5008,
+        "taux_grilles_gagnantes": 0.1692,
+        "retour_sur_mise_pct": -59.67,
+        "p_value_vs_hasard": 0.231,
+        "p_value_holm": 0.231
       },
       {
         "strategie": "machina",
@@ -411,15 +411,15 @@
         "bons_numeros_moyens": 0.4875,
         "taux_grilles_gagnantes": 0.1642,
         "retour_sur_mise_pct": -69.75,
-        "p_value_vs_hasard": 0.0815,
+        "p_value_vs_hasard": 0.0871,
         "p_value_holm": 0.1793
       }
     ]
   },
   "economie": {
     "prix_grille": 2.2,
-    "esperance_gain": 1.0872,
-    "perte_moyenne": 1.1128,
-    "taux_de_retour_pct": 49.42
+    "esperance_gain": 1.0871,
+    "perte_moyenne": 1.1129,
+    "taux_de_retour_pct": 49.41
   }
 }
